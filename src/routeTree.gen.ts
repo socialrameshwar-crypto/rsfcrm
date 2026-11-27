@@ -9,55 +9,55 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
-import { Route as AuthenticatedCustomersRouteImport } from './routes/_authenticated/customers'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
+import { Route as AuthRouteImport } from './routes/auth'
 import { Route as AuthenticatedCrmRouteRouteImport } from './routes/_authenticated/crm/route'
-import { Route as AuthenticatedTemplatesIndexRouteImport } from './routes/_authenticated/templates.index'
-import { Route as AuthenticatedProposalsIndexRouteImport } from './routes/_authenticated/proposals.index'
+import { Route as AuthenticatedCustomersRouteImport } from './routes/_authenticated/customers'
+import { Route as AuthenticatedDashboardRouteImport } from './routes/_authenticated/dashboard'
 import { Route as AuthenticatedCrmIndexRouteImport } from './routes/_authenticated/crm/index'
-import { Route as AuthenticatedTemplatesNewRouteImport } from './routes/_authenticated/templates.new'
-import { Route as AuthenticatedTemplatesIdRouteImport } from './routes/_authenticated/templates.$id'
-import { Route as AuthenticatedSettingsTermsRouteImport } from './routes/_authenticated/settings.terms'
-import { Route as AuthenticatedSettingsRulesRouteImport } from './routes/_authenticated/settings.rules'
-import { Route as AuthenticatedSettingsProductsRouteImport } from './routes/_authenticated/settings.products'
-import { Route as AuthenticatedSettingsContentRouteImport } from './routes/_authenticated/settings.content'
-import { Route as AuthenticatedProposalsNewRouteImport } from './routes/_authenticated/proposals.new'
+import { Route as AuthenticatedProposalsIndexRouteImport } from './routes/_authenticated/proposals.index'
 import { Route as AuthenticatedProposalsIdRouteImport } from './routes/_authenticated/proposals.$id'
-import { Route as AuthenticatedCrmToursIndexRouteImport } from './routes/_authenticated/crm/tours.index'
-import { Route as AuthenticatedCrmQuotationsIndexRouteImport } from './routes/_authenticated/crm/quotations.index'
-import { Route as AuthenticatedCrmProductsIndexRouteImport } from './routes/_authenticated/crm/products.index'
-import { Route as AuthenticatedCrmOrdersIndexRouteImport } from './routes/_authenticated/crm/orders.index'
-import { Route as AuthenticatedCrmLeadsIndexRouteImport } from './routes/_authenticated/crm/leads.index'
-import { Route as AuthenticatedCrmFollowupsIndexRouteImport } from './routes/_authenticated/crm/followups.index'
-import { Route as AuthenticatedCrmCompaniesIndexRouteImport } from './routes/_authenticated/crm/companies.index'
-import { Route as AuthenticatedProposalsIdEditRouteImport } from './routes/_authenticated/proposals.$id.edit'
-import { Route as AuthenticatedCrmQuotationsNewRouteImport } from './routes/_authenticated/crm/quotations.new'
-import { Route as AuthenticatedCrmQuotationsIdRouteImport } from './routes/_authenticated/crm/quotations.$id'
-import { Route as AuthenticatedCrmLeadsNewRouteImport } from './routes/_authenticated/crm/leads.new'
-import { Route as AuthenticatedCrmLeadsIdRouteImport } from './routes/_authenticated/crm/leads.$id'
-import { Route as AuthenticatedCrmCompaniesIdRouteImport } from './routes/_authenticated/crm/companies.$id'
+import { Route as AuthenticatedProposalsNewRouteImport } from './routes/_authenticated/proposals.new'
+import { Route as AuthenticatedSettingsContentRouteImport } from './routes/_authenticated/settings.content'
+import { Route as AuthenticatedSettingsProductsRouteImport } from './routes/_authenticated/settings.products'
+import { Route as AuthenticatedSettingsRulesRouteImport } from './routes/_authenticated/settings.rules'
+import { Route as AuthenticatedSettingsTermsRouteImport } from './routes/_authenticated/settings.terms'
+import { Route as AuthenticatedTemplatesIndexRouteImport } from './routes/_authenticated/templates.index'
+import { Route as AuthenticatedTemplatesIdRouteImport } from './routes/_authenticated/templates.$id'
+import { Route as AuthenticatedTemplatesNewRouteImport } from './routes/_authenticated/templates.new'
 import { Route as AuthenticatedCrmAdminUsersRouteImport } from './routes/_authenticated/crm/admin.users'
+import { Route as AuthenticatedCrmCompaniesIndexRouteImport } from './routes/_authenticated/crm/companies.index'
+import { Route as AuthenticatedCrmCompaniesIdRouteImport } from './routes/_authenticated/crm/companies.$id'
+import { Route as AuthenticatedCrmFollowupsIndexRouteImport } from './routes/_authenticated/crm/followups.index'
+import { Route as AuthenticatedCrmLeadsIndexRouteImport } from './routes/_authenticated/crm/leads.index'
+import { Route as AuthenticatedCrmLeadsIdRouteImport } from './routes/_authenticated/crm/leads.$id'
+import { Route as AuthenticatedCrmLeadsNewRouteImport } from './routes/_authenticated/crm/leads.new'
+import { Route as AuthenticatedCrmOrdersIndexRouteImport } from './routes/_authenticated/crm/orders.index'
+import { Route as AuthenticatedCrmProductsIndexRouteImport } from './routes/_authenticated/crm/products.index'
+import { Route as AuthenticatedCrmQuotationsIndexRouteImport } from './routes/_authenticated/crm/quotations.index'
+import { Route as AuthenticatedCrmQuotationsIdRouteImport } from './routes/_authenticated/crm/quotations.$id'
+import { Route as AuthenticatedCrmQuotationsNewRouteImport } from './routes/_authenticated/crm/quotations.new'
+import { Route as AuthenticatedCrmToursIndexRouteImport } from './routes/_authenticated/crm/tours.index'
+import { Route as AuthenticatedProposalsIdEditRouteImport } from './routes/_authenticated/proposals.$id.edit'
 
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
   id: '/_authenticated',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedDashboardRoute = AuthenticatedDashboardRouteImport.update({
-  id: '/dashboard',
-  path: '/dashboard',
+const AuthenticatedCrmRouteRoute = AuthenticatedCrmRouteRouteImport.update({
+  id: '/crm',
+  path: '/crm',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedCustomersRoute = AuthenticatedCustomersRouteImport.update({
@@ -65,68 +65,20 @@ const AuthenticatedCustomersRoute = AuthenticatedCustomersRouteImport.update({
   path: '/customers',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedCrmRouteRoute = AuthenticatedCrmRouteRouteImport.update({
-  id: '/crm',
-  path: '/crm',
+const AuthenticatedDashboardRoute = AuthenticatedDashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedTemplatesIndexRoute =
-  AuthenticatedTemplatesIndexRouteImport.update({
-    id: '/templates/',
-    path: '/templates/',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedProposalsIndexRoute =
-  AuthenticatedProposalsIndexRouteImport.update({
-    id: '/proposals/',
-    path: '/proposals/',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
 const AuthenticatedCrmIndexRoute = AuthenticatedCrmIndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => AuthenticatedCrmRouteRoute,
 } as any)
-const AuthenticatedTemplatesNewRoute =
-  AuthenticatedTemplatesNewRouteImport.update({
-    id: '/templates/new',
-    path: '/templates/new',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedTemplatesIdRoute =
-  AuthenticatedTemplatesIdRouteImport.update({
-    id: '/templates/$id',
-    path: '/templates/$id',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedSettingsTermsRoute =
-  AuthenticatedSettingsTermsRouteImport.update({
-    id: '/settings/terms',
-    path: '/settings/terms',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedSettingsRulesRoute =
-  AuthenticatedSettingsRulesRouteImport.update({
-    id: '/settings/rules',
-    path: '/settings/rules',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedSettingsProductsRoute =
-  AuthenticatedSettingsProductsRouteImport.update({
-    id: '/settings/products',
-    path: '/settings/products',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedSettingsContentRoute =
-  AuthenticatedSettingsContentRouteImport.update({
-    id: '/settings/content',
-    path: '/settings/content',
-    getParentRoute: () => AuthenticatedRouteRoute,
-  } as any)
-const AuthenticatedProposalsNewRoute =
-  AuthenticatedProposalsNewRouteImport.update({
-    id: '/proposals/new',
-    path: '/proposals/new',
+const AuthenticatedProposalsIndexRoute =
+  AuthenticatedProposalsIndexRouteImport.update({
+    id: '/proposals/',
+    path: '/proposals/',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
 const AuthenticatedProposalsIdRoute =
@@ -135,40 +87,58 @@ const AuthenticatedProposalsIdRoute =
     path: '/proposals/$id',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedCrmToursIndexRoute =
-  AuthenticatedCrmToursIndexRouteImport.update({
-    id: '/tours/',
-    path: '/tours/',
-    getParentRoute: () => AuthenticatedCrmRouteRoute,
+const AuthenticatedProposalsNewRoute =
+  AuthenticatedProposalsNewRouteImport.update({
+    id: '/proposals/new',
+    path: '/proposals/new',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedCrmQuotationsIndexRoute =
-  AuthenticatedCrmQuotationsIndexRouteImport.update({
-    id: '/quotations/',
-    path: '/quotations/',
-    getParentRoute: () => AuthenticatedCrmRouteRoute,
+const AuthenticatedSettingsContentRoute =
+  AuthenticatedSettingsContentRouteImport.update({
+    id: '/settings/content',
+    path: '/settings/content',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedCrmProductsIndexRoute =
-  AuthenticatedCrmProductsIndexRouteImport.update({
-    id: '/products/',
-    path: '/products/',
-    getParentRoute: () => AuthenticatedCrmRouteRoute,
+const AuthenticatedSettingsProductsRoute =
+  AuthenticatedSettingsProductsRouteImport.update({
+    id: '/settings/products',
+    path: '/settings/products',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedCrmOrdersIndexRoute =
-  AuthenticatedCrmOrdersIndexRouteImport.update({
-    id: '/orders/',
-    path: '/orders/',
-    getParentRoute: () => AuthenticatedCrmRouteRoute,
+const AuthenticatedSettingsRulesRoute =
+  AuthenticatedSettingsRulesRouteImport.update({
+    id: '/settings/rules',
+    path: '/settings/rules',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedCrmLeadsIndexRoute =
-  AuthenticatedCrmLeadsIndexRouteImport.update({
-    id: '/leads/',
-    path: '/leads/',
-    getParentRoute: () => AuthenticatedCrmRouteRoute,
+const AuthenticatedSettingsTermsRoute =
+  AuthenticatedSettingsTermsRouteImport.update({
+    id: '/settings/terms',
+    path: '/settings/terms',
+    getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedCrmFollowupsIndexRoute =
-  AuthenticatedCrmFollowupsIndexRouteImport.update({
-    id: '/followups/',
-    path: '/followups/',
+const AuthenticatedTemplatesIndexRoute =
+  AuthenticatedTemplatesIndexRouteImport.update({
+    id: '/templates/',
+    path: '/templates/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTemplatesIdRoute =
+  AuthenticatedTemplatesIdRouteImport.update({
+    id: '/templates/$id',
+    path: '/templates/$id',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedTemplatesNewRoute =
+  AuthenticatedTemplatesNewRouteImport.update({
+    id: '/templates/new',
+    path: '/templates/new',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedCrmAdminUsersRoute =
+  AuthenticatedCrmAdminUsersRouteImport.update({
+    id: '/admin/users',
+    path: '/admin/users',
     getParentRoute: () => AuthenticatedCrmRouteRoute,
   } as any)
 const AuthenticatedCrmCompaniesIndexRoute =
@@ -177,16 +147,51 @@ const AuthenticatedCrmCompaniesIndexRoute =
     path: '/companies/',
     getParentRoute: () => AuthenticatedCrmRouteRoute,
   } as any)
-const AuthenticatedProposalsIdEditRoute =
-  AuthenticatedProposalsIdEditRouteImport.update({
-    id: '/edit',
-    path: '/edit',
-    getParentRoute: () => AuthenticatedProposalsIdRoute,
+const AuthenticatedCrmCompaniesIdRoute =
+  AuthenticatedCrmCompaniesIdRouteImport.update({
+    id: '/companies/$id',
+    path: '/companies/$id',
+    getParentRoute: () => AuthenticatedCrmRouteRoute,
   } as any)
-const AuthenticatedCrmQuotationsNewRoute =
-  AuthenticatedCrmQuotationsNewRouteImport.update({
-    id: '/quotations/new',
-    path: '/quotations/new',
+const AuthenticatedCrmFollowupsIndexRoute =
+  AuthenticatedCrmFollowupsIndexRouteImport.update({
+    id: '/followups/',
+    path: '/followups/',
+    getParentRoute: () => AuthenticatedCrmRouteRoute,
+  } as any)
+const AuthenticatedCrmLeadsIndexRoute =
+  AuthenticatedCrmLeadsIndexRouteImport.update({
+    id: '/leads/',
+    path: '/leads/',
+    getParentRoute: () => AuthenticatedCrmRouteRoute,
+  } as any)
+const AuthenticatedCrmLeadsIdRoute = AuthenticatedCrmLeadsIdRouteImport.update({
+  id: '/leads/$id',
+  path: '/leads/$id',
+  getParentRoute: () => AuthenticatedCrmRouteRoute,
+} as any)
+const AuthenticatedCrmLeadsNewRoute =
+  AuthenticatedCrmLeadsNewRouteImport.update({
+    id: '/leads/new',
+    path: '/leads/new',
+    getParentRoute: () => AuthenticatedCrmRouteRoute,
+  } as any)
+const AuthenticatedCrmOrdersIndexRoute =
+  AuthenticatedCrmOrdersIndexRouteImport.update({
+    id: '/orders/',
+    path: '/orders/',
+    getParentRoute: () => AuthenticatedCrmRouteRoute,
+  } as any)
+const AuthenticatedCrmProductsIndexRoute =
+  AuthenticatedCrmProductsIndexRouteImport.update({
+    id: '/products/',
+    path: '/products/',
+    getParentRoute: () => AuthenticatedCrmRouteRoute,
+  } as any)
+const AuthenticatedCrmQuotationsIndexRoute =
+  AuthenticatedCrmQuotationsIndexRouteImport.update({
+    id: '/quotations/',
+    path: '/quotations/',
     getParentRoute: () => AuthenticatedCrmRouteRoute,
   } as any)
 const AuthenticatedCrmQuotationsIdRoute =
@@ -195,28 +200,23 @@ const AuthenticatedCrmQuotationsIdRoute =
     path: '/quotations/$id',
     getParentRoute: () => AuthenticatedCrmRouteRoute,
   } as any)
-const AuthenticatedCrmLeadsNewRoute =
-  AuthenticatedCrmLeadsNewRouteImport.update({
-    id: '/leads/new',
-    path: '/leads/new',
+const AuthenticatedCrmQuotationsNewRoute =
+  AuthenticatedCrmQuotationsNewRouteImport.update({
+    id: '/quotations/new',
+    path: '/quotations/new',
     getParentRoute: () => AuthenticatedCrmRouteRoute,
   } as any)
-const AuthenticatedCrmLeadsIdRoute = AuthenticatedCrmLeadsIdRouteImport.update({
-  id: '/leads/$id',
-  path: '/leads/$id',
-  getParentRoute: () => AuthenticatedCrmRouteRoute,
-} as any)
-const AuthenticatedCrmCompaniesIdRoute =
-  AuthenticatedCrmCompaniesIdRouteImport.update({
-    id: '/companies/$id',
-    path: '/companies/$id',
+const AuthenticatedCrmToursIndexRoute =
+  AuthenticatedCrmToursIndexRouteImport.update({
+    id: '/tours/',
+    path: '/tours/',
     getParentRoute: () => AuthenticatedCrmRouteRoute,
   } as any)
-const AuthenticatedCrmAdminUsersRoute =
-  AuthenticatedCrmAdminUsersRouteImport.update({
-    id: '/admin/users',
-    path: '/admin/users',
-    getParentRoute: () => AuthenticatedCrmRouteRoute,
+const AuthenticatedProposalsIdEditRoute =
+  AuthenticatedProposalsIdEditRouteImport.update({
+    id: '/edit',
+    path: '/edit',
+    getParentRoute: () => AuthenticatedProposalsIdRoute,
   } as any)
 
 export interface FileRoutesByFullPath {
@@ -423,11 +423,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_authenticated': {
@@ -437,18 +437,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/dashboard': {
-      id: '/_authenticated/dashboard'
-      path: '/dashboard'
-      fullPath: '/dashboard'
-      preLoaderRoute: typeof AuthenticatedDashboardRouteImport
+    '/_authenticated/crm': {
+      id: '/_authenticated/crm'
+      path: '/crm'
+      fullPath: '/crm'
+      preLoaderRoute: typeof AuthenticatedCrmRouteRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/customers': {
@@ -458,25 +458,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedCustomersRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/crm': {
-      id: '/_authenticated/crm'
-      path: '/crm'
-      fullPath: '/crm'
-      preLoaderRoute: typeof AuthenticatedCrmRouteRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/templates/': {
-      id: '/_authenticated/templates/'
-      path: '/templates'
-      fullPath: '/templates/'
-      preLoaderRoute: typeof AuthenticatedTemplatesIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/proposals/': {
-      id: '/_authenticated/proposals/'
-      path: '/proposals'
-      fullPath: '/proposals/'
-      preLoaderRoute: typeof AuthenticatedProposalsIndexRouteImport
+    '/_authenticated/dashboard': {
+      id: '/_authenticated/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof AuthenticatedDashboardRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/crm/': {
@@ -486,53 +472,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedCrmIndexRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
-    '/_authenticated/templates/new': {
-      id: '/_authenticated/templates/new'
-      path: '/templates/new'
-      fullPath: '/templates/new'
-      preLoaderRoute: typeof AuthenticatedTemplatesNewRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/templates/$id': {
-      id: '/_authenticated/templates/$id'
-      path: '/templates/$id'
-      fullPath: '/templates/$id'
-      preLoaderRoute: typeof AuthenticatedTemplatesIdRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/settings/terms': {
-      id: '/_authenticated/settings/terms'
-      path: '/settings/terms'
-      fullPath: '/settings/terms'
-      preLoaderRoute: typeof AuthenticatedSettingsTermsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/settings/rules': {
-      id: '/_authenticated/settings/rules'
-      path: '/settings/rules'
-      fullPath: '/settings/rules'
-      preLoaderRoute: typeof AuthenticatedSettingsRulesRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/settings/products': {
-      id: '/_authenticated/settings/products'
-      path: '/settings/products'
-      fullPath: '/settings/products'
-      preLoaderRoute: typeof AuthenticatedSettingsProductsRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/settings/content': {
-      id: '/_authenticated/settings/content'
-      path: '/settings/content'
-      fullPath: '/settings/content'
-      preLoaderRoute: typeof AuthenticatedSettingsContentRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/proposals/new': {
-      id: '/_authenticated/proposals/new'
-      path: '/proposals/new'
-      fullPath: '/proposals/new'
-      preLoaderRoute: typeof AuthenticatedProposalsNewRouteImport
+    '/_authenticated/proposals/': {
+      id: '/_authenticated/proposals/'
+      path: '/proposals'
+      fullPath: '/proposals/'
+      preLoaderRoute: typeof AuthenticatedProposalsIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/proposals/$id': {
@@ -542,46 +486,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedProposalsIdRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/crm/tours/': {
-      id: '/_authenticated/crm/tours/'
-      path: '/tours'
-      fullPath: '/crm/tours/'
-      preLoaderRoute: typeof AuthenticatedCrmToursIndexRouteImport
-      parentRoute: typeof AuthenticatedCrmRouteRoute
+    '/_authenticated/proposals/new': {
+      id: '/_authenticated/proposals/new'
+      path: '/proposals/new'
+      fullPath: '/proposals/new'
+      preLoaderRoute: typeof AuthenticatedProposalsNewRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/crm/quotations/': {
-      id: '/_authenticated/crm/quotations/'
-      path: '/quotations'
-      fullPath: '/crm/quotations/'
-      preLoaderRoute: typeof AuthenticatedCrmQuotationsIndexRouteImport
-      parentRoute: typeof AuthenticatedCrmRouteRoute
+    '/_authenticated/settings/content': {
+      id: '/_authenticated/settings/content'
+      path: '/settings/content'
+      fullPath: '/settings/content'
+      preLoaderRoute: typeof AuthenticatedSettingsContentRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/crm/products/': {
-      id: '/_authenticated/crm/products/'
-      path: '/products'
-      fullPath: '/crm/products/'
-      preLoaderRoute: typeof AuthenticatedCrmProductsIndexRouteImport
-      parentRoute: typeof AuthenticatedCrmRouteRoute
+    '/_authenticated/settings/products': {
+      id: '/_authenticated/settings/products'
+      path: '/settings/products'
+      fullPath: '/settings/products'
+      preLoaderRoute: typeof AuthenticatedSettingsProductsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/crm/orders/': {
-      id: '/_authenticated/crm/orders/'
-      path: '/orders'
-      fullPath: '/crm/orders/'
-      preLoaderRoute: typeof AuthenticatedCrmOrdersIndexRouteImport
-      parentRoute: typeof AuthenticatedCrmRouteRoute
+    '/_authenticated/settings/rules': {
+      id: '/_authenticated/settings/rules'
+      path: '/settings/rules'
+      fullPath: '/settings/rules'
+      preLoaderRoute: typeof AuthenticatedSettingsRulesRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/crm/leads/': {
-      id: '/_authenticated/crm/leads/'
-      path: '/leads'
-      fullPath: '/crm/leads/'
-      preLoaderRoute: typeof AuthenticatedCrmLeadsIndexRouteImport
-      parentRoute: typeof AuthenticatedCrmRouteRoute
+    '/_authenticated/settings/terms': {
+      id: '/_authenticated/settings/terms'
+      path: '/settings/terms'
+      fullPath: '/settings/terms'
+      preLoaderRoute: typeof AuthenticatedSettingsTermsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/crm/followups/': {
-      id: '/_authenticated/crm/followups/'
-      path: '/followups'
-      fullPath: '/crm/followups/'
-      preLoaderRoute: typeof AuthenticatedCrmFollowupsIndexRouteImport
+    '/_authenticated/templates/': {
+      id: '/_authenticated/templates/'
+      path: '/templates'
+      fullPath: '/templates/'
+      preLoaderRoute: typeof AuthenticatedTemplatesIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/templates/$id': {
+      id: '/_authenticated/templates/$id'
+      path: '/templates/$id'
+      fullPath: '/templates/$id'
+      preLoaderRoute: typeof AuthenticatedTemplatesIdRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/templates/new': {
+      id: '/_authenticated/templates/new'
+      path: '/templates/new'
+      fullPath: '/templates/new'
+      preLoaderRoute: typeof AuthenticatedTemplatesNewRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/crm/admin/users': {
+      id: '/_authenticated/crm/admin/users'
+      path: '/admin/users'
+      fullPath: '/crm/admin/users'
+      preLoaderRoute: typeof AuthenticatedCrmAdminUsersRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
     '/_authenticated/crm/companies/': {
@@ -591,32 +556,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedCrmCompaniesIndexRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
-    '/_authenticated/proposals/$id/edit': {
-      id: '/_authenticated/proposals/$id/edit'
-      path: '/edit'
-      fullPath: '/proposals/$id/edit'
-      preLoaderRoute: typeof AuthenticatedProposalsIdEditRouteImport
-      parentRoute: typeof AuthenticatedProposalsIdRoute
-    }
-    '/_authenticated/crm/quotations/new': {
-      id: '/_authenticated/crm/quotations/new'
-      path: '/quotations/new'
-      fullPath: '/crm/quotations/new'
-      preLoaderRoute: typeof AuthenticatedCrmQuotationsNewRouteImport
+    '/_authenticated/crm/companies/$id': {
+      id: '/_authenticated/crm/companies/$id'
+      path: '/companies/$id'
+      fullPath: '/crm/companies/$id'
+      preLoaderRoute: typeof AuthenticatedCrmCompaniesIdRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
-    '/_authenticated/crm/quotations/$id': {
-      id: '/_authenticated/crm/quotations/$id'
-      path: '/quotations/$id'
-      fullPath: '/crm/quotations/$id'
-      preLoaderRoute: typeof AuthenticatedCrmQuotationsIdRouteImport
+    '/_authenticated/crm/followups/': {
+      id: '/_authenticated/crm/followups/'
+      path: '/followups'
+      fullPath: '/crm/followups/'
+      preLoaderRoute: typeof AuthenticatedCrmFollowupsIndexRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
-    '/_authenticated/crm/leads/new': {
-      id: '/_authenticated/crm/leads/new'
-      path: '/leads/new'
-      fullPath: '/crm/leads/new'
-      preLoaderRoute: typeof AuthenticatedCrmLeadsNewRouteImport
+    '/_authenticated/crm/leads/': {
+      id: '/_authenticated/crm/leads/'
+      path: '/leads'
+      fullPath: '/crm/leads/'
+      preLoaderRoute: typeof AuthenticatedCrmLeadsIndexRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
     '/_authenticated/crm/leads/$id': {
@@ -626,19 +584,61 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedCrmLeadsIdRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
-    '/_authenticated/crm/companies/$id': {
-      id: '/_authenticated/crm/companies/$id'
-      path: '/companies/$id'
-      fullPath: '/crm/companies/$id'
-      preLoaderRoute: typeof AuthenticatedCrmCompaniesIdRouteImport
+    '/_authenticated/crm/leads/new': {
+      id: '/_authenticated/crm/leads/new'
+      path: '/leads/new'
+      fullPath: '/crm/leads/new'
+      preLoaderRoute: typeof AuthenticatedCrmLeadsNewRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
     }
-    '/_authenticated/crm/admin/users': {
-      id: '/_authenticated/crm/admin/users'
-      path: '/admin/users'
-      fullPath: '/crm/admin/users'
-      preLoaderRoute: typeof AuthenticatedCrmAdminUsersRouteImport
+    '/_authenticated/crm/orders/': {
+      id: '/_authenticated/crm/orders/'
+      path: '/orders'
+      fullPath: '/crm/orders/'
+      preLoaderRoute: typeof AuthenticatedCrmOrdersIndexRouteImport
       parentRoute: typeof AuthenticatedCrmRouteRoute
+    }
+    '/_authenticated/crm/products/': {
+      id: '/_authenticated/crm/products/'
+      path: '/products'
+      fullPath: '/crm/products/'
+      preLoaderRoute: typeof AuthenticatedCrmProductsIndexRouteImport
+      parentRoute: typeof AuthenticatedCrmRouteRoute
+    }
+    '/_authenticated/crm/quotations/': {
+      id: '/_authenticated/crm/quotations/'
+      path: '/quotations'
+      fullPath: '/crm/quotations/'
+      preLoaderRoute: typeof AuthenticatedCrmQuotationsIndexRouteImport
+      parentRoute: typeof AuthenticatedCrmRouteRoute
+    }
+    '/_authenticated/crm/quotations/$id': {
+      id: '/_authenticated/crm/quotations/$id'
+      path: '/quotations/$id'
+      fullPath: '/crm/quotations/$id'
+      preLoaderRoute: typeof AuthenticatedCrmQuotationsIdRouteImport
+      parentRoute: typeof AuthenticatedCrmRouteRoute
+    }
+    '/_authenticated/crm/quotations/new': {
+      id: '/_authenticated/crm/quotations/new'
+      path: '/quotations/new'
+      fullPath: '/crm/quotations/new'
+      preLoaderRoute: typeof AuthenticatedCrmQuotationsNewRouteImport
+      parentRoute: typeof AuthenticatedCrmRouteRoute
+    }
+    '/_authenticated/crm/tours/': {
+      id: '/_authenticated/crm/tours/'
+      path: '/tours'
+      fullPath: '/crm/tours/'
+      preLoaderRoute: typeof AuthenticatedCrmToursIndexRouteImport
+      parentRoute: typeof AuthenticatedCrmRouteRoute
+    }
+    '/_authenticated/proposals/$id/edit': {
+      id: '/_authenticated/proposals/$id/edit'
+      path: '/edit'
+      fullPath: '/proposals/$id/edit'
+      preLoaderRoute: typeof AuthenticatedProposalsIdEditRouteImport
+      parentRoute: typeof AuthenticatedProposalsIdRoute
     }
   }
 }
